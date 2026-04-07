@@ -1,3 +1,20 @@
+# Site settings (update these)
+title: Tech demo site
+description: Personal blog powered by Jekyll and GitHub Pages
+baseurl: "" # Leave blank unless the site is hosted as a sub-path
+
+# Set the remote theme
 remote_theme: pages-themes/architect@v0.2.0
+
+# Plugins (GitHub Pages safe list)
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+  - jekyll-remote-theme
+
+# Defaults
+defaults:
+  - scope:
+      path: "" # Defaults to all files
+    values:
+      layout: default
+
+# Include any additional customization, if needed
